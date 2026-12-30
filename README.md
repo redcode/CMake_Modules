@@ -1,4 +1,4 @@
-# CMake Modules
+# <sub><img src="https://zxe.io/assets/images/cmake-icon.svg" height="48" width="48"></sub> CMake Modules
 
 ## Contents
 
