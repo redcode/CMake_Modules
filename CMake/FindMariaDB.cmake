@@ -8,7 +8,7 @@ FindMariaDB
 
 Find the MariaDB Connector/C client library and headers.
 
-This module searches only for MariaDB Connector/C. MySQL client headers and
+This module searches only for MariaDB Connector/C.  MySQL client headers and
 ``libmysqlclient`` are rejected; use ``FindMySQL`` for the Oracle MySQL client.
 
 Result variables

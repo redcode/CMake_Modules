@@ -8,7 +8,7 @@ FindMySQL
 
 Find the Oracle MySQL client library and headers.
 
-This module searches only for the MySQL client distributed by Oracle. MariaDB
+This module searches only for the MySQL client distributed by Oracle.  MariaDB
 Connector/C, including its compatibility headers and ``libmysqlclient``
 symlinks, is rejected; use ``FindMariaDB`` for MariaDB.
 
