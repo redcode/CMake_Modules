@@ -1,4 +1,4 @@
-# CMake-Modules
+# CMake Modules
 
 ## Contents
 
